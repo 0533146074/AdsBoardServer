@@ -1,0 +1,6 @@
+@AdsBoardApi_HostAddress = http://localhost:5135
+
+GET {{AdsBoardApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
